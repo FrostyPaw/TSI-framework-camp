@@ -1,25 +1,376 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Superheroes</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous"
+    >
+
+    <style>
+        body {
+            font-size: 19px;
+        }
+
+        .card {
+            border-radius: 18px;
+        }
+
+        .card-text {
+            line-height: 1.7;
+        }
+
+        .hero-picture {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .hero-heading {
+            letter-spacing: -1px;
+        }
+    </style>
 </head>
-<body>
-    <h1>Superheroes</h1>
 
-    <h2>Superman</h2>
-    <p>Superman is a hero from the planet Krypton. He can fly and has incredible strength. He protects people and fights for justice.</p>
+<body id="top">
 
-    <h2>Batman</h2>
-    <p>Batman protects Gotham City. He has no superpowers, but he uses his intelligence, fighting skills, and special gadgets to stop criminals.</p>
+    <!-- Bootstrap navigation -->
+    <nav class="navbar navbar-expand-lg bg-dark border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="#top">
+                Superheroes
+            </a>
 
-    <h2>Spider-Man</h2>
-    <p>Spider-Man is a young hero named Peter Parker. He can climb walls and uses web shooters to swing between buildings and save people.</p>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#heroNavigation"
+                aria-controls="heroNavigation"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-    <h2>Iron Man</h2>
-    <p>Iron Man is Tony Stark, a talented inventor. He wears a powerful suit of armor that allows him to fly and fight dangerous enemies.</p>
+            <div class="collapse navbar-collapse" id="heroNavigation">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#superman">Superman</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#batman">Batman</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#spiderman">Spider-Man</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ironman">Iron Man</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#wonderwoman">Wonder Woman</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-    <h2>Wonder Woman</h2>
-    <p>Wonder Woman is an Amazon warrior named Diana. She has great strength and uses her magical lasso to fight evil and protect the world.</p>
+    <header class="container py-5">
+        <h1 class="display-3 fw-bold hero-heading mb-3">
+            Superheroes
+        </h1>
+        <p class="lead text-body-secondary mb-0">
+            Meet five heroes who use their abilities, intelligence,
+            and courage to protect the world.
+        </p>
+    </header>
+
+    <main class="container pb-5">
+
+        <!-- Bootstrap responsive grid -->
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6">
+                <article
+                    class="card h-100 shadow overflow-hidden"
+                    id="superman"
+                    aria-labelledby="superman-heading"
+                >
+                    <svg
+                        class="hero-picture"
+                        viewBox="0 0 600 260"
+                        role="img"
+                        aria-label="Superman above a city"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <rect width="600" height="260" fill="#d8eaff"/>
+                        <circle cx="118" cy="76" r="43" fill="#fff5ca"/>
+
+                        <path
+                            d="M0 205H45V164H88V190H130V145H169V196H214V157H252V212H295V177H335V203H380V150H425V189H474V164H520V200H564V173H600V260H0Z"
+                            fill="#b6d2ef"
+                        />
+                        <path
+                            d="M0 230H70V207H110V230H180V203H222V235H300V215H350V230H425V211H468V238H540V206H575V231H600V260H0Z"
+                            fill="#91b9df"
+                        />
+                        <path
+                            d="M285 133Q241 146 221 179L171 260H492Q458 222 441 184Q421 141 376 132Z"
+                            fill="#d93945"
+                        />
+                        <path
+                            d="M296 139Q264 147 249 188L231 260H442L417 186Q403 148 371 139Z"
+                            fill="#206bc2"
+                        />
+                        <path
+                            d="M306 120V145Q332 162 357 145V120Z"
+                            fill="#edb48e"
+                        />
+                        <path
+                            d="M300 70Q300 42 331 41Q365 42 367 72L363 111Q355 134 333 140Q308 132 301 110Z"
+                            fill="#ffd0a7"
+                        />
+                        <path
+                            d="M299 83Q287 53 310 40Q340 23 366 45Q377 59 365 84L358 62Q338 67 321 55L305 70V90Z"
+                            fill="#173452"
+                        />
+                        <path
+                            d="M326 56Q350 61 338 76"
+                            fill="none"
+                            stroke="#173452"
+                            stroke-width="6"
+                            stroke-linecap="round"
+                        />
+                        <path
+                            d="M311 90H321M344 90H353"
+                            stroke="#253d56"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                        />
+                        <path
+                            d="M324 115Q333 120 342 115"
+                            fill="none"
+                            stroke="#a66555"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                        />
+                        <path
+                            d="M292 173H375L385 184L334 230L282 184Z"
+                            fill="#f5cd45"
+                            stroke="#c72e3d"
+                            stroke-width="6"
+                        />
+                        <text
+                            x="334"
+                            y="211"
+                            text-anchor="middle"
+                            font-family="Arial, sans-serif"
+                            font-size="46"
+                            font-weight="900"
+                            font-style="italic"
+                            fill="#c72e3d"
+                        >S</text>
+                        <path
+                            d="M278 188L262 249M393 188L412 249"
+                            stroke="#1555a1"
+                            stroke-width="5"
+                            stroke-linecap="round"
+                        />
+                        <path
+                            d="M266 254H406"
+                            stroke="#efbd43"
+                            stroke-width="12"
+                        />
+                    </svg>
+
+                    <div class="card-body p-4">
+                        <h2 class="card-title h3 text-info mb-3"
+                            id="superman-heading">
+                            Superman
+                        </h2>
+                        <p class="card-text">
+                            Superman is a hero from the planet Krypton.
+                            He can fly and has incredible strength.
+                            He protects people and fights for justice.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <article
+                    class="card h-100 shadow overflow-hidden"
+                    id="batman"
+                    aria-labelledby="batman-heading"
+                >
+                    <svg
+                        class="hero-picture"
+                        viewBox="0 0 600 260"
+                        role="img"
+                        aria-label="Batman watching over Gotham at night"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <rect width="600" height="260" fill="#202b4e"/>
+                        <circle cx="126" cy="78" r="43" fill="#f6dea0"/>
+
+                        <circle cx="57" cy="48" r="2" fill="#d7e1ff"/>
+                        <circle cx="217" cy="56" r="2" fill="#d7e1ff"/>
+                        <circle cx="471" cy="42" r="2" fill="#d7e1ff"/>
+                        <circle cx="543" cy="91" r="2" fill="#d7e1ff"/>
+
+                        <path
+                            d="M0 208H37V151H70V178H106V135H145V183H188V155H227V210H277V163H313V206H367V157H405V182H451V135H490V192H533V158H567V184H600V260H0Z"
+                            fill="#334266"
+                        />
+                        <path
+                            d="M0 237H56V196H97V217H140V182H173V232H232V204H272V237H445V201H486V224H535V198H580V229H600V260H0Z"
+                            fill="#131d35"
+                        />
+                        <path
+                            d="M67 209V220M151 198V211M462 155V167M475 176V188M548 175V188"
+                            stroke="#dfbb6b"
+                            stroke-width="5"
+                        />
+                        <path
+                            d="M297 131Q250 135 227 174L172 260H492L447 176Q421 137 371 132Z"
+                            fill="#101b31"
+                        />
+                        <path
+                            d="M296 142Q270 153 260 185L247 260H426L410 184Q398 153 372 142Z"
+                            fill="#63758e"
+                        />
+                        <path
+                            d="M302 123V149Q334 165 363 148V122Z"
+                            fill="#ddaf89"
+                        />
+                        <path
+                            d="M296 76L299 26L317 48Q334 43 351 48L370 26L373 78L366 117Q351 138 335 141Q314 135 304 117Z"
+                            fill="#17243c"
+                        />
+                        <path
+                            d="M309 105L333 112L361 104L357 121Q346 134 335 136Q322 131 313 121Z"
+                            fill="#edc4a1"
+                        />
+                        <path
+                            d="M307 84L324 90L309 94ZM361 84L343 90L359 94Z"
+                            fill="#edf5ff"
+                        />
+                        <path
+                            d="M328 120H343"
+                            stroke="#996f59"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                        />
+                        <ellipse
+                            cx="335"
+                            cy="189"
+                            rx="47"
+                            ry="25"
+                            fill="#edc44e"
+                        />
+                        <path
+                            d="M296 181Q309 185 317 173L323 187L329 184L332 176L335 183L338 176L341 184L347 187L353 173Q361 185 374 181L367 198Q352 193 335 208Q318 193 303 198Z"
+                            fill="#17243c"
+                        />
+                        <path
+                            d="M274 192L260 251M398 192L412 251"
+                            stroke="#455870"
+                            stroke-width="5"
+                            stroke-linecap="round"
+                        />
+                        <path
+                            d="M258 254H415"
+                            stroke="#d9af48"
+                            stroke-width="12"
+                        />
+                        <rect
+                            x="324"
+                            y="245"
+                            width="24"
+                            height="15"
+                            rx="3"
+                            fill="#f6d879"
+                        />
+                    </svg>
+
+                    <div class="card-body p-4">
+                        <h2 class="card-title h3 text-warning mb-3"
+                            id="batman-heading">
+                            Batman
+                        </h2>
+                        <p class="card-text">
+                            Batman protects Gotham City. He has no
+                            superpowers, but he uses his intelligence,
+                            fighting skills, and special gadgets
+                            to stop criminals.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow border-danger"
+                         id="spiderman">
+                    <div class="card-body p-4">
+                        <h2 class="card-title h3 text-danger mb-3">
+                            Spider-Man
+                        </h2>
+                        <p class="card-text">
+                            Spider-Man is a young hero named Peter Parker.
+                            He can climb walls and uses web shooters
+                            to swing between buildings and save people.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow border-warning"
+                         id="ironman">
+                    <div class="card-body p-4">
+                        <h2 class="card-title h3 text-warning mb-3">
+                            Iron Man
+                        </h2>
+                        <p class="card-text">
+                            Iron Man is Tony Stark, a talented inventor.
+                            He wears a powerful suit of armor that
+                            allows him to fly and fight dangerous enemies.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow border-info"
+                         id="wonderwoman">
+                    <div class="card-body p-4">
+                        <h2 class="card-title h3 text-info mb-3">
+                            Wonder Woman
+                        </h2>
+                        <p class="card-text">
+                            Wonder Woman is an Amazon warrior named Diana.
+                            She has great strength and uses her magical
+                            lasso to fight evil and protect the world.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Bootstrap JavaScript for the mobile navigation -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"
+    ></script>
+
 </body>
 </html>
